@@ -3,7 +3,8 @@
 A full-stack travel listings platform where users can explore destinations, list their own properties, and leave reviews. Built with Node.js, Express, MongoDB, leaflet and Passport.js for authentication.
 
 ## Deployment Link
-(click)(https://wanderlust-85he.onrender.com/listings)
+You can access the live project here:  
+[Wanderlust Live](https://wanderlust-85he.onrender.com/listings)
 
 ## Features
 
