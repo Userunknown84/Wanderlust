@@ -40,11 +40,9 @@ mongoose
   .catch((err) => console.log(err));
 
 
-  const store = MongoStore({
-  mongoUrl: mongoUrl,
-  crypto:{
-    secret:process.env.SECRET,
-  },
+  const store = new MongoStore({
+  uri: mongoUrl,
+  secret:process.env.SECRET,
   touchAfter:24*3600,
 });
 store.on("error",(err)=>{
@@ -63,7 +61,7 @@ app.use(
     cookie: {
       secure: false,
       httpOnly: true,
-      expires: Date.now() + 7 * 24 * 60 * 60 * 1000,
+      expires: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000),
       maxAge: 7 * 24 * 60 * 60 * 1000,
     },
   })
